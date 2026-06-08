@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Chat</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="auth-page">
+
+<div class="app">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h3>🤖 AI Chat</h3>
+
+        <a href="/home" class="btn">➕ New Chat</a>
+        <a href="/delete_history" class="btn delete">🗑 Delete History</a>
+
+        <!-- Bottom profile -->
+        <div class="sidebar-profile">
+            👤 {{ user }}
+        </div>
+    </div>
+
+    <!-- Main Chat -->
+    <div class="main">
+
+        <!-- Header -->
+        <div class="topbar">
+            <div>Sentiment Bot</div>
+
+            <div class="profile-dropdown">
+                👤 {{ user }}
+                <div class="dropdown">
+                    <a href="/logout">Logout</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Chat Area -->
+        <div class="chat-box" id="chat-box">
+            {% for review, sentiment in history[::-1] %}
+                <div class="user-msg">{{ review }}</div>
+                <div class="bot-msg">{{ sentiment }}</div>
+            {% endfor %}
+
+            <!-- Typing animation -->
+            <div id="typing" class="bot-msg" style="display:none;">
+                🤖 Bot is thinking...
+            </div>
+        </div>
+
+        <!-- Input -->
+        <form action="/predict" method="POST" class="input-area" onsubmit="showTyping()">
+            <textarea name="review" placeholder="Send a message..." required></textarea>
+            <button type="submit">Send</button>
+        </form>
+
+    </div>
+
+</div>
+
+<script>
+function showTyping() {
+    document.getElementById("typing").style.display = "block";
+}
+</script>
+
+</body>
+</html>

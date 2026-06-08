@@ -1,0 +1,169 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #343541;
+    color: white;
+}
+
+.app {
+    display: flex;
+    height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    background: #202123;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.btn {
+    display: block;
+    padding: 10px;
+    margin: 10px 0;
+    background: #444654;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.delete {
+    background: #a83232;
+}
+
+/* Bottom profile */
+.sidebar-profile {
+    margin-top: auto;
+    padding: 10px;
+    background: #444654;
+    border-radius: 5px;
+}
+
+/* Main */
+.main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Topbar */
+.topbar {
+    background: #444654;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Profile dropdown */
+.profile-dropdown {
+    position: relative;
+    cursor: pointer;
+}
+
+.dropdown {
+    display: none;
+    position: absolute;
+    right: 0;
+    background: #202123;
+    padding: 10px;
+}
+
+.profile-dropdown:hover .dropdown {
+    display: block;
+}
+
+/* Chat */
+.chat-box {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+/* Messages */
+.user-msg {
+    text-align: right;
+    margin: 10px;
+    background: #4CAF50;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.bot-msg {
+    text-align: left;
+    margin: 10px;
+    background: #444654;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+/* Input */
+.input-area {
+    display: flex;
+    padding: 10px;
+    background: #40414f;
+}
+
+textarea {
+    flex: 1;
+    height: 60px;
+    border-radius: 8px;
+    border: none;
+    padding: 10px;
+}
+
+button {
+    margin-left: 10px;
+    padding: 10px;
+    background: #19c37d;
+    border: none;
+    color: white;
+}
+/* 🔐 LOGIN / SIGNUP PAGE (LIGHT THEME) */
+.auth-page {
+    position: fixed;
+    inset: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #f5f6fa;  /* 🔥 simple light color */
+}
+
+/* Login box */
+.container {
+    width: 320px;
+    background: white;
+    color: #333;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0px 6px 20px rgba(0,0,0,0.1);
+}
+
+/* Input fields */
+.container input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* Button */
+.container button {
+    width: 100%;
+    padding: 10px;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 6px;
+}
+
+/* Links */
+.container a {
+    color: #4CAF50;
+    text-decoration: none;
+}
